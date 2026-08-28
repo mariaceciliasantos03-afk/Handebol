@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HandBlog - Mundo do Handebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🤾 HandBlog</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#noticias">Notícias</a>
+            <a href="#jogadores">Jogadores</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div>
+                <h1>O mundo do handebol na palma da sua mão!</h1>
+                <p>
+                    Notícias, curiosidades, jogadores e tudo sobre um dos
+                    esportes mais emocionantes do mundo.
+                </p>
+
+                <a href="#noticias" class="botao">Ver notícias</a>
+            </div>
+        </section>
+
+        <section id="noticias" class="secao">
+            <h2>📰 Últimas notícias</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <div class="icone">🏆</div>
+                    <h3>Grandes competições</h3>
+                    <p>
+                        Confira informações sobre os principais campeonatos
+                        nacionais e internacionais de handebol.
+                    </p>
+                    <button onclick="lerMais('competicoes')">
+                        Ler mais
+                    </button>
+                </article>
+
+                <article class="card">
+                    <div class="icone">🤾‍♂️</div>
+                    <h3>Craques do handebol</h3>
+                    <p>
+                        Conheça jogadores que fizeram história e inspiram
+                        novas gerações dentro das quadras.
+                    </p>
+                    <button onclick="lerMais('jogadores')">
+                        Ler mais
+                    </button>
+                </article>
+
+                <article class="card">
+                    <div class="icone">🔥</div>
+                    <h3>Curiosidades</h3>
+                    <p>
+                        Descubra regras, fatos curiosos e informações
+                        interessantes sobre o handebol.
+                    </p>
+                    <button onclick="lerMais('curiosidades')">
+                        Ler mais
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="jogadores" class="secao jogadores">
+            <h2>⭐ Jogadores em destaque</h2>
+
+            <div class="jogadores-container">
+
+                <div class="jogador">
+                    <div class="foto">🤾</div>
+                    <h3>Armador</h3>
+                    <p>Especialista em criar jogadas e organizar o ataque.</p>
+                </div>
+
+                <div class="jogador">
+                    <div class="foto">🥅</div>
+                    <h3>Goleiro</h3>
+                    <p>Responsável por defender a equipe e evitar os gols.</p>
+                </div>
+
+                <div class="jogador">
+                    <div class="foto">⚡</div>
+                    <h3>Ponta</h3>
+                    <p>Jogador rápido, habilidoso e perigoso nos contra-ataques.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre secao">
+            <h2>📖 Sobre o HandBlog</h2>
+
+            <p>
+                O HandBlog foi criado para reunir informações e curiosidades
+                sobre o handebol. Aqui você pode aprender mais sobre as regras,
+                posições, campeonatos e grandes momentos desse esporte.
+            </p>
+        </section>
+
+        <section id="contato" class="secao contato">
+            <h2>📩 Entre em contato</h2>
+
+            <form onsubmit="enviarMensagem(event)">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+
+                <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+
+            <p id="resultado"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HandBlog - Todos os direitos reservados.</p>
+        <p>🤾 Feito para quem ama handebol!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
